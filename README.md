@@ -1,0 +1,1 @@
+# equity-research-generator_1.0
